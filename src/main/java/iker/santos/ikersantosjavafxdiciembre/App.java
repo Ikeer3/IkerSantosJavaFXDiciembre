@@ -30,7 +30,7 @@ public class App extends Application {
 
         navigationManager.navegarA(ViewType.LOGIN);
 
-        Scene scene = new Scene(layoutPrincipal, 600, 500);
+        Scene scene = new Scene(layoutPrincipal, 600, 400);
         stage.setTitle("Examen JavaFX Diciembre");
         stage.setScene(scene);
         stage.show();

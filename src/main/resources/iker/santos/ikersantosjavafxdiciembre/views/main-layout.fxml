@@ -2,7 +2,6 @@
 
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
 
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.layout.BorderPane?>
@@ -13,20 +12,12 @@
             stylesheets="@../styles/theme.css">
 
     <top>
-        <HBox styleClass="cabeceras">
+        <HBox spacing="300.0" styleClass="cabeceras">
             <padding>
                 <Insets bottom="16.0" left="14.0" right="14.0" top="16.0"/>
             </padding>
             <Label text="Portal de acceso" styleClass="titulo"/>
-            <Button text="Cerrar Sesión" disable="true" onAction="#cerrarSesion"/>
+            <Button styleClass="botonCerrar" text="Cerrar Sesión" disable="true" onAction="#cerrarSesion"/>
         </HBox>
     </top>
-    <bottom>
-        <VBox>
-            <padding>
-                <Insets bottom="16.0" left="14.0" right="14.0" top="16.0"/>
-            </padding>
-            <Label text="Pie permanente - Iker Santos"/>
-        </VBox>
-    </bottom>
 </BorderPane>

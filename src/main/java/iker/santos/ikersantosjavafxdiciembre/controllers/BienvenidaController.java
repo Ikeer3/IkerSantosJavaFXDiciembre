@@ -18,5 +18,8 @@ public class BienvenidaController implements NavigationAware {
         this.navigationManager = Objects.requireNonNull(manager);
     }
 
-
+    @FXML
+    private void initialize() {
+        lblUsuario.setText("Bienvenido, Iker");
+    }
 }

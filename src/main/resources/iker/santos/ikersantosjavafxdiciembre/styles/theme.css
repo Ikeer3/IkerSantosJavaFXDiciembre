@@ -1,0 +1,20 @@
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.cabeceras {
+    -fx-background-color: lightgrey;
+}
+
+.botonCerrar {
+    -fx-padding: 10px;
+}
+
+.botonEntrar {
+    -fx-padding: 15px;
+    -fx-background-color: darkgreen;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}

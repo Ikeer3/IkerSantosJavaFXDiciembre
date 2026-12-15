@@ -3,16 +3,40 @@ package iker.santos.ikersantosjavafxdiciembre.controllers;
 import iker.santos.ikersantosjavafxdiciembre.navigation.NavigationAware;
 import iker.santos.ikersantosjavafxdiciembre.navigation.NavigationManager;
 import iker.santos.ikersantosjavafxdiciembre.navigation.ViewType;
+import javafx.beans.binding.Bindings;
+import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.control.PasswordField;
+import javafx.scene.control.TextField;
 
 import java.util.Objects;
 
 public class LoginController implements NavigationAware {
 
+    @FXML
+    private TextField txtUsuario;
+    @FXML
+    private PasswordField pfPassword;
+    @FXML
+    private Button btnEntrar;
     private NavigationManager navigationManager;
 
     @Override
     public void setNavigationManager(NavigationManager manager) {
         this.navigationManager = Objects.requireNonNull(manager);
+    }
+
+    @FXML
+    private void initialize() {
+        validaciones();
+    }
+
+    public void validaciones() {
+        String usuarioValido = txtUsuario.getText();
+        String passwordValido = String.valueOf(Integer.parseInt(pfPassword.getText()));
+        if (usuarioValido && passwordValido) {
+            btnEntrar.setDisable(true);
+        }
     }
 
     public void irABienvenida() {
