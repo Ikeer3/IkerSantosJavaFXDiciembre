@@ -5,12 +5,24 @@
 <?import javafx.scene.layout.VBox?>
 
 <?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="iker.santos.ikersantosjavafxdiciembre.controllers.MainLayoutController">
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="iker.santos.ikersantosjavafxdiciembre.controllers.MainLayoutController"
+            stylesheets="@../styles/theme.css">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
     </padding>
 
-    <Label fx:id="welcomeText"/>
-    <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+    <top>
+        <VBox styleClass="cabeceras">
+            <Label text="Título permanente - Examen JavaFX" styleClass="titulo"/>
+            <HBox>
+                <Button text="Cerrar Sesión" onAction="#cerrarSesion"/>
+            </HBox>
+        </VBox>
+    </top>
+    <bottom>
+        <Label text="Pie permanente - Iker Santos"/>
+    </bottom>
+</BorderPane>
