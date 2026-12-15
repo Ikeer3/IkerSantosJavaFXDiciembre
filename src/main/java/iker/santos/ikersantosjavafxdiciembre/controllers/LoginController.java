@@ -33,8 +33,9 @@ public class LoginController implements NavigationAware {
 
     public void validaciones() {
         String usuarioValido = txtUsuario.getText();
-        String passwordValido = String.valueOf(Integer.parseInt(pfPassword.getText()));
-        if (usuarioValido && passwordValido) {
+        String passwordValido = pfPassword.getText();
+
+        if (usuarioValido.matches("Iker") && passwordValido.matches("12345678")) {
             btnEntrar.setDisable(true);
         }
     }
