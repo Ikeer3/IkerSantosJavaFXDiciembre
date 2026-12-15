@@ -1,14 +1,19 @@
 package iker.santos.ikersantosjavafxdiciembre.controllers;
 
-import javafx.fxml.FXML;
-import javafx.scene.control.Label;
+import iker.santos.ikersantosjavafxdiciembre.navigation.NavigationManager;
+import iker.santos.ikersantosjavafxdiciembre.navigation.ViewType;
+
+import java.util.Objects;
 
 public class MainLayoutController {
-    @FXML
-    private Label welcomeText;
 
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Welcome to JavaFX Application!");
+    private NavigationManager navigationManager;
+
+    public void setNavigationManager(NavigationManager manager) {
+        this.navigationManager = Objects.requireNonNull(manager);
+    }
+
+    public void cerrarSesion() {
+        navigationManager.navegarA(ViewType.LOGIN);
     }
 }
